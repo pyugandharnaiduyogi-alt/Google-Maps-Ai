@@ -132,4 +132,7 @@ def trip_response(trip: Trip) -> TripResponse:
         updated_at=trip.updated_at,
         **plan,
     )
+    
+def root():
+    return {"message": "Backend is running"}
 
