@@ -136,3 +136,9 @@ def trip_response(trip: Trip) -> TripResponse:
 def root():
     return {"message": "Backend is running"}
 
+from fastapi.responses import RedirectResponse
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse(url="/docs")
+
