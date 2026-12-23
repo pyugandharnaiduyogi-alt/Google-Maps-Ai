@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run full stack",
+			"type": "shell",
+			"command": "bash",
+			"args": [
+				"-lc",
+				"cd backend && .venv/bin/uvicorn app.main:app --reload --host 127.0.0.1 --port 8000 & cd /Users/yugandhar/Downloads/google-maps-ai/frontend && npm run dev"
+			],
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

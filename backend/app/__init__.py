@@ -1,0 +1,2 @@
+"""Travel planner backend package."""
+
